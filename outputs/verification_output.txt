@@ -1,0 +1,11 @@
+23 exact symbolic identities and 3 rational bound checks passed.
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'PC2449.fixed_boundary_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2449.miao_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2449.stability_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2449.extend_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2449.small_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2449.negative_mass_spectral_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2449.compact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2449.boundary_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ALL VERIFICATION CHECKS PASSED
